@@ -1,4 +1,3 @@
-```markdown
 # Sistema de Administración de Espacios y Actividades Deportivas
 
 Sistema desarrollado en equipo en **Java** aplicando Programación Orientada a Objetos (POO) para gestionar el uso de instalaciones deportivas, horarios de clases y periodos de mantenimiento.
